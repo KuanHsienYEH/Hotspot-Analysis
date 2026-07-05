@@ -1,0 +1,12 @@
+/.idea/
+/spark-warehouse/
+/target/
+/test/
+target/
+.metals/
+.bloop/
+.vscode/
+.idea/
+*.class
+*.jar
+test/output*
